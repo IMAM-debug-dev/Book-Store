@@ -30,11 +30,11 @@ const userSchema = new mongoose.Schema({
     },
     favouritse:[{
         type: mongoose.Types.ObjectId,
-        ref:"books"
+        ref:"Book"
     }],
     card:[{
         type: mongoose.Types.ObjectId,
-        ref:"Books"
+        ref:"Book"
     }],
     orders:[
         {
